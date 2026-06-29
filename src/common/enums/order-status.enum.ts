@@ -1,0 +1,11 @@
+export enum OrderStatus {
+  PENDING = 'PENDING',
+
+  CONFIRMED = 'CONFIRMED',
+
+  PROCESSING = 'PROCESSING',
+
+  DELIVERED = 'DELIVERED',
+
+  CANCELLED = 'CANCELLED',
+}
